@@ -1,4 +1,16 @@
-# 脑草稿
+# Brain Scratchpad
+
+Capture ideas on a freeform canvas and sort cards into zones on a separate board.
+
+## Installation
+
+In Obsidian, open Settings → Community plugins, browse for **Brain Scratchpad**, then install and enable it. For manual installation, download `main.js`, `manifest.json`, and `styles.css` from the [latest GitHub release](https://github.com/vryTfmcat/brain-scratchpad/releases/latest). Place them in `.obsidian/plugins/brain-scratchpad/` inside your vault, then reload Obsidian and enable the plugin.
+
+## Usage
+
+Open the scratchpad from the ribbon or command palette. Choose a folder in your vault or accept the default `脑草稿/`. Add notes, links, and drawings, then use the save action to export a Canvas file. The sorting board can export a Markdown snapshot into the same folder. The interface is in Chinese.
+
+## 中文说明
 
 在自由画布上放置便签、连线和涂鸦，或把卡片分到分类板的不同区域。
 
