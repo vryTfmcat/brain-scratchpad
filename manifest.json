@@ -1,7 +1,7 @@
 {
   "id": "brain-scratchpad",
   "name": "Brain Scratchpad",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "minAppVersion": "1.13.0",
   "description": "Capture ideas on a freeform canvas, sort cards into zones, and save snapshots locally.",
   "author": "vryTfmcat",

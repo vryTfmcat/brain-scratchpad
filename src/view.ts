@@ -865,8 +865,8 @@ export class BrainScratchpadView extends ItemView {
     ta.value = note.text;
 
     const autoResize = () => {
-      ta.style.height = "auto";
-      ta.style.height = `${Math.max(44, ta.scrollHeight)}px`;
+      ta.setCssStyles({ height: "auto" });
+      ta.setCssStyles({ height: `${Math.max(44, ta.scrollHeight)}px` });
     };
     window.requestAnimationFrame(autoResize);
 

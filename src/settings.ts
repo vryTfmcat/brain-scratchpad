@@ -13,7 +13,7 @@ export class BrainScratchpadSettingTab extends PluginSettingTab {
   display(): void {
     const { containerEl } = this;
     containerEl.empty();
-    containerEl.createEl("h2", { text: "脑草稿 · 设置" });
+    new Setting(containerEl).setName("脑草稿 · 设置").setHeading();
 
     new Setting(containerEl)
       .setName("快照保存目录")
