@@ -1,0 +1,17 @@
+{
+  "name": "brain-scratchpad",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit -p tsconfig.json && node build.mjs",
+    "deploy": "npm run build && node build.mjs --deploy",
+    "test": "node --experimental-strip-types --test src/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "esbuild": "0.28.1",
+    "obsidian": "1.13.1",
+    "typescript": "5.9.3"
+  }
+}
